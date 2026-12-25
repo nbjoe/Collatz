@@ -1,5 +1,8 @@
 import Collatz.Congruence
 
+-- References [bernstein1996 rozier2018] in references/references.bib
+-- Background on parity coding. Here positive valuation words fix an odd residue class.
+
 /-! 正指数词的存在性及其唯一的奇剩余类。 -/
 namespace Collatz
 

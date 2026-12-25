@@ -1,5 +1,8 @@
 import Collatz.Finite
 
+-- References [barina2025] in references/references.bib
+-- Scale comparison only. The project checks its own finite certificates.
+
 /-! 一百万以内的严格下降证书。每份核验 10,000 个 4i-1。
     每份独立交给 Lean 内核做定义归约，保证不依赖编译器求值。 -/
 namespace Collatz

@@ -1,5 +1,8 @@
 import Collatz.Finite
 
+-- References [simons2005 hercher2023 hercher2026] in references/references.bib
+-- Compare cycle counting conventions. Consult the correction to Theorem 21.
+
 /-! 下界 M 把每步的 3x+1 放大率限制在 3+1/M。
     全程使用自然数，避免对临界对数比作浮点舍入。 -/
 namespace Collatz

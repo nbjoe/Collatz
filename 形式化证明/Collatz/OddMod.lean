@@ -1,5 +1,8 @@
 import Collatz.FalsePath
 
+-- References [tao2022] in references/references.bib
+-- Uses the affine identity. Coverage of a window differs from endpoint congruence.
+
 /-! 奇模数与指数词。输入可以任选奇模剩余类，覆盖结论用有限表核验。 -/
 namespace Collatz.OddMod
 

@@ -1,5 +1,8 @@
 import Collatz.Certificate
 
+-- References [terras1976 everett1977] in references/references.bib
+-- Stopping-time background. Coefficient crossing and actual descent have distinct definitions.
+
 /-! 下降时刻与指数和。大起点的短前缀可用斜率精确判断首次下降。
     更长的前缀仍可使用含常数项的必要条件。 -/
 namespace Collatz

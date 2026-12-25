@@ -1,5 +1,8 @@
 import Collatz.Words
 
+-- References [tao2022 tao2019] in references/references.bib
+-- Compare the Syracuse iterate formula in Lemma 2.1 of the preprint. The converse here requires an odd endpoint.
+
 /-! 固定指数词的整数仿射公式，含带奇终点的逆命题。 -/
 namespace Collatz
 

@@ -1,5 +1,8 @@
 import Collatz.PrimeDynamics
 
+-- References [palcoux2017] in references/references.bib
+-- Context only. The 4p+7 cutoff is proved here. The remaining enumeration is external.
+
 /-! 对 4p+7 给出可证明的截断，余下有限范围由外部程序单独枚举。 -/
 namespace Collatz.PrimeDynamics
 

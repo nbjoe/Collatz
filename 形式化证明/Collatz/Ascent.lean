@@ -1,5 +1,8 @@
 import Collatz.Basic
 
+-- References [simons2007] in references/references.bib
+-- Continuous ascent under the shortcut map. Compare the stopping convention before identifying a block.
+
 /-! 从模 4 判据到连续上升段。所有下标都是 S 步数。 -/
 namespace Collatz
 

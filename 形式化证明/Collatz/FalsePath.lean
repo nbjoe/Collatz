@@ -1,5 +1,8 @@
 import Collatz.InfinitePath
 
+-- References [rozier2018] in references/references.bib
+-- Background only. The explicit recursive word is a project construction with priority unassessed.
+
 /-! 不最终周期、每个有限前缀都能实现、每个正长度前缀都扩张，
     却没有同一个普通正奇数起点的明确例子。 -/
 namespace Collatz.FalsePath

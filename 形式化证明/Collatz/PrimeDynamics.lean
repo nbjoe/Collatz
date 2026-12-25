@@ -1,6 +1,9 @@
 import Collatz.PrimeFactors
 import Collatz.DivisorCycle
 
+-- References [palcoux2017] in references/references.bib
+-- Related question for B=1. The proof here assumes K divides B and allows any deterministic prime divisor choice.
+
 namespace Collatz.PrimeDynamics
 
 theorem G_path {K B x : Nat} (hk : 0<K) (hx : 2≤x) (t : Nat) :

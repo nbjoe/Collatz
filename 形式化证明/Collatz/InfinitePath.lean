@@ -1,5 +1,8 @@
 import Collatz.Residues
 
+-- References [bernstein1996 rozier2018] in references/references.bib
+-- Compatible residues encode a 2-adic path. This file asks for an ordinary positive integer start.
+
 /-! 有限指数词的相容族。用二次幂的剩余类直接描述其二进极限。
     不需要选取实数或调用拓扑库。 -/
 namespace Collatz

@@ -1,6 +1,9 @@
 import Collatz.LongGrowth
 import Collatz.LowBits
 
+-- References [fu2026] in references/references.bib
+-- Context for phase decompositions only. The claim is deterministic for the observations specified here.
+
 /-! 任意长的共同呼吸记录与任意多位的共同低位仍允许下一方向相反。
     下标从 0 起，共同的 m 次完整呼吸之后再比较第 m+1 次。 -/
 namespace Collatz.History

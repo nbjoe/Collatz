@@ -1,5 +1,8 @@
 import Collatz.OddMod
 
+-- References [tao2022 bernstein1996] in references/references.bib
+-- Affine and parity background. No claim that every escaping orbit triggers this obstruction.
+
 /-! 两个起点共享右侧指数词，同时模奇数 m 同余时，间距获得因子 m。 -/
 namespace Collatz.OddMod
 
