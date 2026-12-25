@@ -1,9 +1,11 @@
 cff-version: 1.2.0
-message: "Please cite the repository and the commit used in your work."
+message: "Cite the repository, exact commit, and theorem or experiment used. See ACADEMIC_INTEGRITY.md."
 title: "Collatz Research: Binary Dynamics and Formal Verification"
 authors:
   - name: "nbjoe"
 type: software
+url: "https://github.com/nbjoe/Collatz"
+abstract: "Lean 4 formalizations and Python experiments on Collatz trajectories and affine prime-factor iterations. The global conjecture remains open."
 repository-code: "https://github.com/nbjoe/Collatz"
 keywords:
   - Collatz conjecture

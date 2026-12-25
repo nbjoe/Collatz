@@ -1,5 +1,7 @@
 # Claim register · 命题状态
 
+[Theorem sources](references/theorem-sources.md) · [Priority review](references/novelty-audit.md) · [Errata](references/errata.md)
+
 Each row records the scope of the evidence. The linked statements determine the precise hypotheses. No priority claims are made.
 
 | ID | Claim | Evidence | Source |
@@ -14,7 +16,7 @@ Each row records the scope of the evidence. The linked statements determine the 
 | PF-02 | Cycle length independent of start for fixed parameters | Refuted by explicit cycles | [cycles47](形式化证明/Collatz/PrimeDynamics.lean) |
 | PF-03 | Exactly three cycles of least period at most 9 for 4p+7 | Computer-assisted, partially formalized | [Lean cutoff](形式化证明/Collatz/PrimeShort.lean) and [Python enumeration](代码/校验/phase5.py) |
 | PF-04 | Eventual repetition for all positive K and B | Open here | [Report](报告/第五阶段_最大质因数迭代.md) |
-| CC-01 | All starts from 1 to one million reach 1 | Lean finite certificate | [Audit](形式化证明/Audit.lean) |
+| CC-01 | All starts from 1 to one million reach 1 | Lean finite certificate | [hits_million](形式化证明/Collatz/Million.lean) |
 | CC-02 | Convergence for every positive integer | Open | [Equivalent formulations](形式化证明/Collatz/Reduction.lean) |
 
 ## Review priorities

@@ -1,5 +1,7 @@
 # Collatz Research
 
+[How to cite](ACADEMIC_INTEGRITY.md) · [Sources](references/README.md) · [Claim provenance](references/theorem-sources.md) · [AI disclosure](AI_DISCLOSURE.md)
+
 [中文导览](README.zh-CN.md) · [Claim register](RESEARCH_STATUS.md) · [Lean project](形式化证明/README.md) · [Reproduction](#reproduce)
 
 This repository studies the odd Collatz map $S(n)=(3n+1)/2^{v_2(3n+1)}$ through binary runs, exponent sequences and modular constraints. A separate line of work studies affine iterations that retain the largest prime factor.

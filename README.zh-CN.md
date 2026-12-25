@@ -1,5 +1,7 @@
 # 角谷猜想研究
 
+[学术与引用规范](ACADEMIC_INTEGRITY.md) · [参考文献](references/references.md) · [定理来源](references/theorem-sources.md) · [勘误](references/errata.md) · [原创性审计](references/novelty-audit.md) · [AI 使用](AI_DISCLOSURE.md)
+
 [English](README.md) · [命题状态与证据](RESEARCH_STATUS.md) · [Lean 复核步骤](形式化证明/README.md)
 
 **角谷猜想仍未解决。** 本项目研究奇数轨道的二进制结构、指数词与同余约束，另设最大质因数迭代支线。阅读旧稿时以[统一定义与勘误](论文/研究定义与原稿勘误.md)为准。
