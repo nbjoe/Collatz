@@ -1,0 +1,54 @@
+name: Research checks
+on:
+  push:
+    branches: [main]
+    paths: ['形式化证明/**', '代码/校验/**', '.github/workflows/verify.yml']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      replay:
+        description: Replay all project modules with the Lean kernel
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+      - run: python -B -m unittest discover -s 代码/校验 -p 'test_*.py'
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      LEAN_NUM_THREADS: '3'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          lake-package-directory: 形式化证明
+          auto-config: 'false'
+          build: 'true'
+          build-args: Collatz Collatz.Residues Collatz.SmokeTest Collatz.Controls Collatz.FalsePath Collatz.SharedHistory Collatz.OddSpacing Collatz.PrimeShort collatz
+          use-mathlib-cache: 'false'
+      - name: Audit axioms and cross-check Python
+        working-directory: 形式化证明
+        run: |
+          lake env lean Audit.lean
+          python3 -B verify.py --upto 10000
+      - name: Kernel replay
+        if: inputs.replay
+        working-directory: 形式化证明
+        run: lake env leanchecker -v Collatz

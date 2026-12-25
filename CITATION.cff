@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the repository and the commit used in your work."
+title: "Collatz Research: Binary Dynamics and Formal Verification"
+authors:
+  - name: "nbjoe"
+type: software
+repository-code: "https://github.com/nbjoe/Collatz"
+keywords:
+  - Collatz conjecture
+  - Lean 4
+  - Number theory
+  - Formal verification
